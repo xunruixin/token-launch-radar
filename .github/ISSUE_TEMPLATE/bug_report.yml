@@ -1,0 +1,24 @@
+name: Bug report
+description: Something on the board or dashboard looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect instead? If a protocol is ranked or filtered wrongly, name it and link its DefiLlama page.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: The dashboard URL, or the exact command you ran locally (including flags).
+      placeholder: https://xunruixin.github.io/token-launch-radar/ or node main.ts --min-tvl 5000000
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version (local runs only)
+      placeholder: v22.18.0
