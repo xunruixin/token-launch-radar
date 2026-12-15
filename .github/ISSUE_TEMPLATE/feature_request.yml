@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest an improvement to the model, data or dashboard
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the gap in the current board/dashboard, not just the solution you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: For model changes, explain the new factor/filter and what data it would use. Note that every number must come from DefiLlama — proposals that need hand-kept lists or guessed data can't be accepted.
+    validations:
+      required: true
