@@ -1,0 +1,33 @@
+{
+  "author": "xunruixin",
+  "bugs": {
+    "url": "https://github.com/xunruixin/token-launch-radar/issues"
+  },
+  "description": "Ranks pre-token DeFi protocols by implied launch value from live DefiLlama data, with a static dashboard and a farm plan per protocol.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "homepage": "https://xunruixin.github.io/token-launch-radar/",
+  "keywords": [
+    "defillama",
+    "defi",
+    "airdrop",
+    "token-launch",
+    "tvl",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "name": "token-launch-radar",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xunruixin/token-launch-radar.git"
+  },
+  "scripts": {
+    "data": "node main.ts --data-only --output data",
+    "site": "node main.ts --from-data data --output site",
+    "start": "node main.ts",
+    "test": "node --test 'test/*.test.ts'"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
