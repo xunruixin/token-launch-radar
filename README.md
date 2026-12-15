@@ -11,7 +11,6 @@ the board as a static dashboard with a concrete farm plan for each
 protocol. The board is regenerated daily by GitHub Actions.
 
 **Live dashboard:** https://xunruixin.github.io/token-launch-radar/
-*(goes live once GitHub Pages is enabled for the repository)*
 
 [中文说明](README.zh-CN.md)
 
