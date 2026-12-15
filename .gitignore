@@ -1,0 +1,9 @@
+# Generated site output (data/ is committed on purpose: it is the
+# published board the dashboard renders, refreshed daily by CI)
+out/
+site/
+
+# Dependencies and local noise (the project itself has zero dependencies)
+node_modules/
+*.log
+.DS_Store
